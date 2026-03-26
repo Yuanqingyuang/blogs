@@ -71,10 +71,10 @@
       <div class="outer">
         <section id="main">
   
-    <article id="post-hello-world" class="h-entry article article-type-post" itemprop="blogPost" itemscope itemtype="https://schema.org/BlogPosting">
+    <article id="post-task1" class="h-entry article article-type-post" itemprop="blogPost" itemscope itemtype="https://schema.org/BlogPosting">
   <div class="article-meta">
-    <a href="/blogs/2026/03/26/hello-world/" class="article-date">
-  <time class="dt-published" datetime="2026-03-26T12:03:27.978Z" itemprop="datePublished">2026-03-26</time>
+    <a href="/blogs/2026/03/26/task1/" class="article-date">
+  <time class="dt-published" datetime="2026-03-26T12:32:01.000Z" itemprop="datePublished">2026-03-26</time>
 </a>
     
   </div>
@@ -85,7 +85,7 @@
         
   
     <h1 itemprop="name">
-      <a class="p-name article-title" href="/blogs/2026/03/26/hello-world/">Hello World</a>
+      <a class="p-name article-title" href="/blogs/2026/03/26/task1/">task1</a>
     </h1>
   
 
@@ -93,24 +93,25 @@
     
     <div class="e-content article-entry" itemprop="articleBody">
       
-        <p>Welcome to <a target="_blank" rel="noopener" href="https://hexo.io/">Hexo</a>! This is your very first post. Check <a target="_blank" rel="noopener" href="https://hexo.io/docs/">documentation</a> for more info. If you get any problems when using Hexo, you can find the answer in <a target="_blank" rel="noopener" href="https://hexo.io/docs/troubleshooting.html">troubleshooting</a> or you can ask me on <a target="_blank" rel="noopener" href="https://github.com/hexojs/hexo/issues">GitHub</a>.</p>
-<h2 id="Quick-Start"><a href="#Quick-Start" class="headerlink" title="Quick Start"></a>Quick Start</h2><h3 id="Create-a-new-post"><a href="#Create-a-new-post" class="headerlink" title="Create a new post"></a>Create a new post</h3><figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">$ hexo new <span class="string">&quot;My New Post&quot;</span></span><br></pre></td></tr></table></figure>
-
-<p>More info: <a target="_blank" rel="noopener" href="https://hexo.io/docs/writing.html">Writing</a></p>
-<h3 id="Run-server"><a href="#Run-server" class="headerlink" title="Run server"></a>Run server</h3><figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">$ hexo server</span><br></pre></td></tr></table></figure>
-
-<p>More info: <a target="_blank" rel="noopener" href="https://hexo.io/docs/server.html">Server</a></p>
-<h3 id="Generate-static-files"><a href="#Generate-static-files" class="headerlink" title="Generate static files"></a>Generate static files</h3><figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">$ hexo generate</span><br></pre></td></tr></table></figure>
-
-<p>More info: <a target="_blank" rel="noopener" href="https://hexo.io/docs/generating.html">Generating</a></p>
-<h3 id="Deploy-to-remote-sites"><a href="#Deploy-to-remote-sites" class="headerlink" title="Deploy to remote sites"></a>Deploy to remote sites</h3><figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">$ hexo deploy</span><br></pre></td></tr></table></figure>
-
-<p>More info: <a target="_blank" rel="noopener" href="https://hexo.io/docs/one-command-deployment.html">Deployment</a></p>
+        <h1 id="Task1"><a href="#Task1" class="headerlink" title="Task1"></a>Task1</h1><hr>
+<h2 id="0x00C语言基础任务"><a href="#0x00C语言基础任务" class="headerlink" title="0x00C语言基础任务"></a>0x00C语言基础任务</h2><ul>
+<li>任务代码如下<figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br><span class="line">14</span><br><span class="line">15</span><br><span class="line">16</span><br><span class="line">17</span><br><span class="line">18</span><br><span class="line">19</span><br><span class="line">20</span><br><span class="line">21</span><br><span class="line">22</span><br><span class="line">23</span><br></pre></td><td class="code"><pre><span class="line">#include&lt;iostream&gt;</span><br><span class="line">using namespace std;</span><br><span class="line">int main()</span><br><span class="line">&#123;</span><br><span class="line">	string Password;</span><br><span class="line">	Password = &quot;123456&quot;;</span><br><span class="line">	string Input;</span><br><span class="line">	while (1)</span><br><span class="line">	&#123;</span><br><span class="line">		cout &lt;&lt; &quot;请输入密码：&quot;;</span><br><span class="line">		cin &gt;&gt; Input;</span><br><span class="line">		if (Input == Password)</span><br><span class="line">		&#123;</span><br><span class="line">			cout &lt;&lt; &quot;密码正确！&quot;;</span><br><span class="line">			break;</span><br><span class="line">		&#125;</span><br><span class="line">		else</span><br><span class="line">		&#123;</span><br><span class="line">			cout &lt;&lt; &quot;密码错误！请重试&quot;;</span><br><span class="line">		&#125;</span><br><span class="line">	&#125;</span><br><span class="line">	return 0;</span><br><span class="line">&#125;</span><br></pre></td></tr></table></figure></li>
+</ul>
+<h2 id="0x01-工具入门"><a href="#0x01-工具入门" class="headerlink" title="0x01 工具入门"></a>0x01 工具入门</h2><ul>
+<li>CyberChef：万能数据处理神器</li>
+<li>DIE (Detect It Easy)：快速识别可执行文件的架构和加壳情况</li>
+<li>010 Editor：超强二进制编辑器（模板强大）</li>
+<li>IDApro已安装</li>
+</ul>
+<h2 id="0x02-虚拟机-Linux-安装"><a href="#0x02-虚拟机-Linux-安装" class="headerlink" title="0x02 虚拟机 &amp; Linux 安装"></a>0x02 虚拟机 &amp; Linux 安装</h2><ul>
+<li>已安装VM</li>
+<li>已安装<code>Linux</code>,<code>kali</code>,<code>windows</code>系统</li>
+</ul>
 
       
     </div>
     <footer class="article-footer">
-      <a data-url="https://yuanqingyuang.github.io/blogs/2026/03/26/hello-world/" data-id="cmn7g51rn000020wgeuip5due" data-title="Hello World" class="article-share-link"><span class="fa fa-share">Share</span></a>
+      <a data-url="https://yuanqingyuang.github.io/blogs/2026/03/26/task1/" data-id="cmn7gfr4i00001kwgar3e37ib" data-title="task1" class="article-share-link"><span class="fa fa-share">Share</span></a>
       
       
       
@@ -153,7 +154,7 @@
       <ul>
         
           <li>
-            <a href="/blogs/2026/03/26/hello-world/">Hello World</a>
+            <a href="/blogs/2026/03/26/task1/">task1</a>
           </li>
         
       </ul>
