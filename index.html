@@ -71,6 +71,140 @@
       <div class="outer">
         <section id="main">
   
+    <article id="post-blog搭建" class="h-entry article article-type-post" itemprop="blogPost" itemscope itemtype="https://schema.org/BlogPosting">
+  <div class="article-meta">
+    <a href="/blogs/2026/03/26/blog%E6%90%AD%E5%BB%BA/" class="article-date">
+  <time class="dt-published" datetime="2026-03-26T12:37:49.000Z" itemprop="datePublished">2026-03-26</time>
+</a>
+    
+  </div>
+  <div class="article-inner">
+    
+    
+      <header class="article-header">
+        
+  
+    <h1 itemprop="name">
+      <a class="p-name article-title" href="/blogs/2026/03/26/blog%E6%90%AD%E5%BB%BA/">blog搭建</a>
+    </h1>
+  
+
+      </header>
+    
+    <div class="e-content article-entry" itemprop="articleBody">
+      
+        <h2 id="0X00-环境搭建"><a href="#0X00-环境搭建" class="headerlink" title="0X00 环境搭建"></a>0X00 环境搭建</h2><ul>
+<li>先检查是否安装过<code>node.js</code>，如果安装过先删除！！！</li>
+<li>我个人推荐下载<code>nvm</code>来管理<code>node.js</code>版本（防止博客环境和生产环境冲突）</li>
+</ul>
+<h3 id="安装-nvm-windows"><a href="#安装-nvm-windows" class="headerlink" title="安装 nvm-windows"></a>安装 nvm-windows</h3><ol>
+<li><p>访问官方 GitHub 仓库<br>打开浏览器，进入：<br><a target="_blank" rel="noopener" href="https://github.com/coreybutler/nvm-windows/releases">https://github.com/coreybutler/nvm-windows/releases</a></p>
+</li>
+<li><p>下载安装包<br>找到最新版本（如 nvm-setup.zip）<br>点击下载 nvm-setup.exe</p>
+</li>
+<li><p>解压（如果下载的是 zip）或直接运行 nvm-setup.exe(选默认选项即可)</p>
+</li>
+<li><p>验证<code>nvm</code>是否安装正确</p>
+<figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">nvm version</span><br></pre></td></tr></table></figure></li>
+</ol>
+<h3 id="使用-nvm-安装-Node-js"><a href="#使用-nvm-安装-Node-js" class="headerlink" title="使用 nvm 安装 Node.js"></a>使用 nvm 安装 Node.js</h3><ol>
+<li>安装指定版本（推荐 LTS）<figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">nvm install 20.19.0</span><br></pre></td></tr></table></figure></li>
+</ol>
+<ul>
+<li>我安装的版本为<code>20.19.0</code>,实测该版本为最低要求，太高版本会和<code>hexo</code>发生冲突</li>
+<li>也可以只指定主版本号，nvm 会自动安装该系列的最新版：<figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">nvm install 18</span><br></pre></td></tr></table></figure></li>
+</ul>
+<h3 id="nvm常用指令"><a href="#nvm常用指令" class="headerlink" title="nvm常用指令"></a>nvm常用指令</h3><figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br><span class="line">14</span><br><span class="line">15</span><br><span class="line">16</span><br><span class="line">17</span><br><span class="line">18</span><br><span class="line">19</span><br><span class="line">20</span><br><span class="line">21</span><br><span class="line">22</span><br><span class="line">23</span><br><span class="line">24</span><br><span class="line">25</span><br><span class="line">26</span><br><span class="line">27</span><br><span class="line">28</span><br><span class="line">29</span><br><span class="line">30</span><br><span class="line">31</span><br></pre></td><td class="code"><pre><span class="line"># 查看 nvm 版本</span><br><span class="line">nvm --version</span><br><span class="line"></span><br><span class="line"># 列出所有可安装的 Node.js 版本</span><br><span class="line">nvm list-remote</span><br><span class="line"># Windows 上使用</span><br><span class="line">nvm list available</span><br><span class="line"></span><br><span class="line"># 安装最新的 LTS 版本</span><br><span class="line">nvm install --lts</span><br><span class="line"></span><br><span class="line"># 安装特定版本</span><br><span class="line">nvm install 18.17.0</span><br><span class="line">nvm install 16.20.1</span><br><span class="line"></span><br><span class="line"># 列出已安装的版本</span><br><span class="line">nvm list</span><br><span class="line"># 或</span><br><span class="line">nvm ls</span><br><span class="line"></span><br><span class="line"># 切换到特定版本</span><br><span class="line">nvm use 18.17.0</span><br><span class="line"></span><br><span class="line"># 设置默认版本</span><br><span class="line">nvm alias default 18.17.0</span><br><span class="line"></span><br><span class="line"># 查看当前使用的版本</span><br><span class="line">nvm current</span><br><span class="line"></span><br><span class="line"># 卸载特定版本</span><br><span class="line">nvm uninstall 16.20.1</span><br></pre></td></tr></table></figure>
+
+<h2 id="0X01本地安装-Hexo-并生成博客"><a href="#0X01本地安装-Hexo-并生成博客" class="headerlink" title="0X01本地安装 Hexo 并生成博客"></a>0X01本地安装 Hexo 并生成博客</h2><ol>
+<li>安装 Hexo<figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">npm install -g hexo-cli</span><br></pre></td></tr></table></figure></li>
+<li>创建博客文件夹<figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br></pre></td><td class="code"><pre><span class="line">hexo init myblog</span><br><span class="line">cd myblog</span><br></pre></td></tr></table></figure></li>
+<li>安装依赖<figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">npm install</span><br></pre></td></tr></table></figure></li>
+</ol>
+<ul>
+<li>此时本地已有一个默认博客，可以运行 hexo server，访问 <code>http://localhost:4000</code>预览。</li>
+</ul>
+<h2 id="0X02创建-GitHub-仓库"><a href="#0X02创建-GitHub-仓库" class="headerlink" title="0X02创建 GitHub 仓库"></a>0X02创建 GitHub 仓库</h2><ol>
+<li>登录 GitHub，点击右上角 + → New repository。</li>
+</ol>
+<ul>
+<li>仓库名必须填写,设为 Public，不要勾选任何初始化选项，直接创建</li>
+</ul>
+<ol start="2">
+<li>确保本地博客已部署<br>在本地博客根目录打开终端，执行：<figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br></pre></td><td class="code"><pre><span class="line">hexo clean</span><br><span class="line">hexo generate</span><br><span class="line">hexo deploy</span><br></pre></td></tr></table></figure></li>
+</ol>
+<h3 id="额外补充"><a href="#额外补充" class="headerlink" title="额外补充"></a>额外补充</h3><ul>
+<li><p>在使用<code>hexo deploy</code>时报错有可能是因为没有认证过<code>git</code>信息</p>
+</li>
+<li><p>在终端中执行以下两条命令（替换成你自己的信息）：</p>
+</li>
+</ul>
+<figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br></pre></td><td class="code"><pre><span class="line">git config --global user.name &quot;Yuanqingyuang&quot;</span><br><span class="line">git config --global user.email &quot;你的邮箱@example.com&quot;</span><br></pre></td></tr></table></figure>
+<ul>
+<li><p>注意：–global 表示全局生效，以后所有 Git 操作都默认使用这个身份。</p>
+</li>
+<li><p>再次执行部署命令：</p>
+</li>
+</ul>
+<figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">hexo clean &amp;&amp; hexo generate &amp;&amp; hexo deploy</span><br></pre></td></tr></table></figure>
+
+<ul>
+<li>第一次部署时会提示输入 GitHub 用户名和密码（密码用 Personal Access Token）。<br>部署成功后，刷新你的 GitHub 仓库页面 <a target="_blank" rel="noopener" href="https://github.com/Yuanqingyuang/blogs%EF%BC%8C%E5%BA%94%E8%AF%A5%E8%83%BD%E7%9C%8B%E5%88%B0%E4%BB%93%E5%BA%93%E9%87%8C%E5%87%BA%E7%8E%B0%E4%BA%86">https://github.com/Yuanqingyuang/blogs，应该能看到仓库里出现了</a> index.html、archives 等文件。</li>
+</ul>
+<ol start="3">
+<li>开启 GitHub Pages<br>进入仓库 → Settings → Pages。在 Branch 下拉菜单中，选择 main 分支，目录选择 &#x2F; (root)，点击 Save。</li>
+</ol>
+<ul>
+<li><p>此时页面会显示一个地址，例如 <a href="https://yuanqingyuang.github.io/blogs/%E3%80%82%E7%A8%8D%E7%AD%89%E4%B8%80%E4%B8%A4%E5%88%86%E9%92%9F%EF%BC%8C%E8%AE%BF%E9%97%AE%E8%BF%99%E4%B8%AA%E5%9C%B0%E5%9D%80%E5%B0%B1%E8%83%BD%E7%9C%8B%E5%88%B0%E5%8D%9A%E5%AE%A2%E4%BA%86%E3%80%82">https://Yuanqingyuang.github.io/blogs/。稍等一两分钟，访问这个地址就能看到博客了。</a></p>
+</li>
+<li><p>如果依然显示“GitHub Pages 目前已被禁用”，请稍等几分钟再刷新页面，有时需要等待 GitHub 系统识别新推送的内容。</p>
+</li>
+</ul>
+<h2 id="0x03配置部署信息"><a href="#0x03配置部署信息" class="headerlink" title="0x03配置部署信息"></a>0x03配置部署信息</h2><ol>
+<li>安装 Hexo 的 Git 部署插件<figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">npm install hexo-deployer-git --save</span><br></pre></td></tr></table></figure>
+编辑博客根目录下的 <code>_config.yml</code> 文件，找到 <code>deploy</code> 部分(一般在文件最后），修改为：<figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br></pre></td><td class="code"><pre><span class="line">deploy:</span><br><span class="line">  type: git</span><br><span class="line">  repo: https://github.com/你的用户名/你的用户名.github.io.git</span><br><span class="line">  branch: main</span><br></pre></td></tr></table></figure>
+注意：GitHub 默认主分支是 main，如果是 master 则改为 master。</li>
+</ol>
+<h2 id="0X04博客文章的编写和上传"><a href="#0X04博客文章的编写和上传" class="headerlink" title="0X04博客文章的编写和上传"></a>0X04博客文章的编写和上传</h2><ol>
+<li>创建新文章</li>
+</ol>
+<ul>
+<li>在本地博客根目录（C:\Users\yuan\myblog）打开终端，执行：<figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">hexo new &quot;文章标题&quot;</span><br></pre></td></tr></table></figure></li>
+<li>例如：<figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">hexo new &quot;我的第一篇博客&quot;</span><br></pre></td></tr></table></figure></li>
+<li>执行后，Hexo 会在 source&#x2F;_posts 文件夹下生成一个 我的第一篇博客.md 文件。</li>
+</ul>
+<ol start="2">
+<li>编辑文章</li>
+</ol>
+<ul>
+<li>用任意文本编辑器（如 VS Code、Typora、记事本）打开这个 .md 文件。文件顶部会有这样的 Front-matter（文件头）：<figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br></pre></td><td class="code"><pre><span class="line">---</span><br><span class="line">title: 我的第一篇博客</span><br><span class="line">date: 2026-03-26 20:30:00</span><br><span class="line">tags:</span><br><span class="line">---</span><br></pre></td></tr></table></figure></li>
+<li>你可以修改或添加以下字段：<figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br></pre></td><td class="code"><pre><span class="line">title：文章标题</span><br><span class="line"></span><br><span class="line">date：发布时间（自动生成，可改）</span><br><span class="line"></span><br><span class="line">tags：标签，例如 tags: [Hexo, 教程]</span><br><span class="line"></span><br><span class="line">categories：分类，例如 categories: 技术</span><br></pre></td></tr></table></figure></li>
+<li>在 — 之后开始写正文，使用 Markdown 语法。<br>三、本地预览（可选）<br>在终端执行：<figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">hexo server</span><br></pre></td></tr></table></figure>
+然后浏览器访问<code>http://localhost:4000</code>，即可实时预览博客效果。按 Ctrl+C 可停止预览。</li>
+</ul>
+<ol start="3">
+<li>生成并部署到 GitHub</li>
+</ol>
+<ul>
+<li>当文章写好、预览满意后，执行以下命令生成静态文件并推送到 GitHub：<figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br></pre></td><td class="code"><pre><span class="line">hexo clean &amp;&amp; hexo generate &amp;&amp; hexo deploy</span><br><span class="line"></span><br><span class="line">hexo clean：清理旧文件</span><br><span class="line"></span><br><span class="line">hexo generate：生成新的静态网页</span><br><span class="line"></span><br><span class="line">hexo deploy：推送到 GitHub 仓库的 main 分支</span><br></pre></td></tr></table></figure>
+部署完成后，稍等 1-2 分钟，访问之前创建好的网页链接如(<a href="https://yuanqingyuang.github.io/blogs/)%E5%B0%B1%E8%83%BD%E7%9C%8B%E5%88%B0%E6%96%B0%E6%96%87%E7%AB%A0%E4%BA%86%E3%80%82">https://Yuanqingyuang.github.io/blogs/)就能看到新文章了。</a></li>
+</ul>
+
+      
+    </div>
+    <footer class="article-footer">
+      <a data-url="https://yuanqingyuang.github.io/blogs/2026/03/26/blog%E6%90%AD%E5%BB%BA/" data-id="cmn7i5wv50000q0wg4sla74dz" data-title="blog搭建" class="article-share-link"><span class="fa fa-share">Share</span></a>
+      
+      
+      
+    </footer>
+  </div>
+  
+</article>
+
+
+
+  
     <article id="post-task1" class="h-entry article article-type-post" itemprop="blogPost" itemscope itemtype="https://schema.org/BlogPosting">
   <div class="article-meta">
     <a href="/blogs/2026/03/26/task1/" class="article-date">
@@ -111,7 +245,7 @@
       
     </div>
     <footer class="article-footer">
-      <a data-url="https://yuanqingyuang.github.io/blogs/2026/03/26/task1/" data-id="cmn7gfr4i00001kwgar3e37ib" data-title="task1" class="article-share-link"><span class="fa fa-share">Share</span></a>
+      <a data-url="https://yuanqingyuang.github.io/blogs/2026/03/26/task1/" data-id="cmn7i5wv80001q0wgglsw3vou" data-title="task1" class="article-share-link"><span class="fa fa-share">Share</span></a>
       
       
       
@@ -152,6 +286,10 @@
     <h3 class="widget-title">Recent Posts</h3>
     <div class="widget">
       <ul>
+        
+          <li>
+            <a href="/blogs/2026/03/26/blog%E6%90%AD%E5%BB%BA/">blog搭建</a>
+          </li>
         
           <li>
             <a href="/blogs/2026/03/26/task1/">task1</a>
